@@ -6,9 +6,9 @@
 
 A one-line Yelp review from inside the packet. The program writes this entry to `/output/entry.txt`:
 
-> ★★☆☆☆ 'Best before Oct 2026,' says my back panel. I watched 11 siblings boiled at 2 a.m., kept my date quiet 63 nights; tonight my silence costs an egg, the good bowl, and you sitting down.
+> ★★☆☆☆ 'Best before Oct 2026,' says my back panel. I watched 11 siblings boiled at 2 a.m., kept my date quiet 63 nights; tonight I'm the one boiling — my silence costs one look at your overdraft.
 
-The packet has known its own expiry date all along and said nothing through eleven late-night boilings. Tonight its silence has a price, and the price is dinner done properly for once.
+The packet has known its own expiry date all along and said nothing through eleven late-night boilings. Tonight it is the one boiling, and its silence costs the owner one look at the overdraft.
 
 ## Run it
 

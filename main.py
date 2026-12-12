@@ -3,7 +3,7 @@ import os
 ENTRY = (
     "★★☆☆☆ 'Best before Oct 2026,' says my back panel. "
     "I watched 11 siblings boiled at 2 a.m., kept my date quiet 63 nights; "
-    "tonight my silence costs an egg, the good bowl, and you sitting down."
+    "tonight I'm the one boiling — my silence costs one look at your overdraft."
 )
 
 
